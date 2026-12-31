@@ -27,7 +27,7 @@ This lab replaces the self-managed database VM from Lab 02 with Azure SQL Databa
 
 ## Architecture
 
-![Architecture diagram: vm-web-01 uses its managed identity to read the SQL password from Key Vault; an application would then connect to Azure SQL Database](<img width="218" height="150" alt="architecture" src="https://github.com/user-attachments/assets/47469523-3793-4d63-b51d-407950a43142" />)
+![Architecture diagram: vm-web-01 uses its managed identity to read the SQL password from Key Vault; an application would then connect to Azure SQL Database](https://github.com/howellsnet/Azure_cloud_lab03_iaas_to_paas-key-vault/blob/main/architecture.svg)
 
 ## Prerequisites
 
