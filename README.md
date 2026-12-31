@@ -1,6 +1,6 @@
 # Lab 03: Modernizing to PaaS and Securing Secrets
 
-**👩🏾‍💻 Author:** Howells Ekwueme · <img width="264" height="149" alt="image" src="https://github.com/user-attachments/assets/6f6af6e0-7625-480e-abbc-81282da212e3" />
+**👩🏾‍💻 Author:** Howells Ekwueme · <img width="50" height="30" alt="image" src="https://github.com/user-attachments/assets/6f6af6e0-7625-480e-abbc-81282da212e3" />
 LinkedIn:https://www.linkedin.com/in/howells-e-ba338352/
 
 🎥 Watch me build this lab!
