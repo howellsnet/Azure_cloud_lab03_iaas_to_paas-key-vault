@@ -6,7 +6,7 @@ LinkedIn:https://www.linkedin.com/in/howells-e-ba338352/
 🎥 Watch me build this lab!
 👉 [![Watch the video](link_to_your_thumbnail_image)](link_to_your_loom_video)
 
-## Overview
+## 📌 Overview
 
 This lab replaces the self-managed database VM from Lab 02 with Azure SQL Database, stores the SQL password in Azure Key Vault, and lets the web server read it using a managed identity.
 
@@ -46,7 +46,7 @@ This lab replaces the self-managed database VM from Lab 02 with Azure SQL Databa
 
 SQL server and Key Vault names must be globally unique. If one is taken, add numbers and update the commands below.
 
-##🚀 Implementation
+## 🚀 Implementation
 
 ### 1. Remove the database VM
 
@@ -86,7 +86,7 @@ curl -s -o /dev/null -w "%{http_code}\n" -H "Authorization: Bearer $TOKEN" "http
 
 **Expected result:** `200`. This confirms access without printing the password.
 
-##🛡️ Security Considerations
+## 🛡️ Security Considerations
 
 - **Allow Azure services** admits connections from any Azure resource, including other customers'. For tighter control, turn it off and allow only the VM's public IP, or use a private endpoint.
 - Anyone who can run commands on `vm-web-01` can use its identity to read the secret.
