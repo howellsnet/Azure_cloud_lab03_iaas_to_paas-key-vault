@@ -4,7 +4,7 @@
 LinkedIn:https://www.linkedin.com/in/howells-e-ba338352/
 
 🎥 Watch me build this lab!
-👉 [![Watch the video](link_to_your_thumbnail_image)](link_to_your_loom_video)
+👉 [![Watch the video](link_to_your_thumbnail_image)](https://www.loom.com/share/34b27e382668428aba81ba0e2fb14761)
 
 ## 📌 Overview
 
